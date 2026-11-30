@@ -1,24 +1,24 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","219","Kiểm tra chức năng sắp xếp với tùy chọn: az","tests.saucedemo","2026-11-29","passed","2026-11-29","TestInventoryScenarios","test_inventory","",""
-"**Mục tiêu:** Kiểm tra phản hồi của hệ thống đối với kịch bản: Đăng nhập với tài khoản bị khóa
-
-**Tài khoản test:** `locked_out_user` / `secret_sauce`
-
-**Kết quả kỳ vọng:** Báo lỗi chính xác `Epic sadface: Sorry, this user has been locked out.`","12483","[TC01_LOCKED_USER] Đăng nhập với tài khoản bị khóa","tests.saucedemo","2026-11-29","passed","2026-11-29","TestLoginScenarios","test_login","",""
-"**Mục tiêu:** Chứng minh Framework có thể mở các Context hoàn toàn mới, không bị ảnh hưởng bởi file `auth_state.json` của SauceDemo khi chạy song song.","580","Tương tác độc lập: Thêm/Xóa phần tử động","tests.external_demo","2026-11-29","passed","2026-11-29","TestExternalSite","test_external","",""
-"","215","Kiểm tra chức năng sắp xếp với tùy chọn: lohi","tests.saucedemo","2026-11-29","passed","2026-11-29","TestInventoryScenarios","test_inventory","",""
-"","842","Thêm sản phẩm vào giỏ hàng thành công (Không cần Login lại)","tests.saucedemo","2026-11-29","passed","2026-11-29","TestCartScenarios","test_cart","",""
+"**Mục tiêu:** Chứng minh Framework có thể mở các Context hoàn toàn mới, không bị ảnh hưởng bởi file `auth_state.json` của SauceDemo khi chạy song song.","1132","Tương tác độc lập: Thêm/Xóa phần tử động","tests.external_demo","2026-11-30","passed","2026-11-30","TestExternalSite","test_external","",""
+"","385","Kiểm tra chức năng sắp xếp với tùy chọn: za","tests.saucedemo","2026-11-30","passed","2026-11-30","TestInventoryScenarios","test_inventory","",""
+"**Kịch bản đặc biệt:** Test case này sẽ thực hiện đăng nhập vào Herokuapp trong khi các test case của SauceDemo đang chạy ngầm bằng file `auth_state.json`. Nếu pass, chứng tỏ Playwright đã cách ly hoàn toàn Cookie của 2 luồng.","1352","Tương tác độc lập: Đăng nhập bằng form","tests.external_demo","2026-11-30","passed","2026-11-30","TestExternalSite","test_external","",""
+"","254","Kiểm tra chức năng sắp xếp với tùy chọn: az","tests.saucedemo","2026-11-30","passed","2026-11-30","TestInventoryScenarios","test_inventory","",""
+"","1095","Tương tác độc lập: Bật/Tắt Checkbox","tests.external_demo","2026-11-30","passed","2026-11-30","TestExternalSite","test_external","",""
+"","917","Thêm sản phẩm vào giỏ hàng thành công (Không cần Login lại)","tests.saucedemo","2026-11-30","passed","2026-11-30","TestCartScenarios","test_cart","",""
 "**Mục tiêu:** Kiểm tra phản hồi của hệ thống đối với kịch bản: Đăng nhập không nhập mật khẩu
 
 **Tài khoản test:** `standard_user` / ``
 
-**Kết quả kỳ vọng:** Báo lỗi chính xác `Epic sadface: Password is required`","11560","[TC02_NO_PASSWORD] Đăng nhập không nhập mật khẩu","tests.saucedemo","2026-11-29","passed","2026-11-29","TestLoginScenarios","test_login","",""
+**Kết quả kỳ vọng:** Báo lỗi chính xác `Epic sadface: Password is required`","1223","[TC02_NO_PASSWORD] Đăng nhập không nhập mật khẩu","tests.saucedemo","2026-11-30","passed","2026-11-30","TestLoginScenarios","test_login","",""
 "**Mục tiêu:** Kiểm tra phản hồi của hệ thống đối với kịch bản: Nhập sai mật khẩu của tài khoản
 
 **Tài khoản test:** `standard_user` / `invalid_password_123`
 
-**Kết quả kỳ vọng:** Báo lỗi chính xác `Epic sadface: Username and password do not match any user in this service`","11090","[TC03_WRONG_PASSWORD] Nhập sai mật khẩu của tài khoản","tests.saucedemo","2026-11-29","passed","2026-11-29","TestLoginScenarios","test_login","",""
-"","443","Tương tác độc lập: Bật/Tắt Checkbox","tests.external_demo","2026-11-29","passed","2026-11-29","TestExternalSite","test_external","",""
-"","203","Kiểm tra chức năng sắp xếp với tùy chọn: hilo","tests.saucedemo","2026-11-29","passed","2026-11-29","TestInventoryScenarios","test_inventory","",""
-"","253","Kiểm tra chức năng sắp xếp với tùy chọn: za","tests.saucedemo","2026-11-29","passed","2026-11-29","TestInventoryScenarios","test_inventory","",""
-"**Kịch bản đặc biệt:** Test case này sẽ thực hiện đăng nhập vào Herokuapp trong khi các test case của SauceDemo đang chạy ngầm bằng file `auth_state.json`. Nếu pass, chứng tỏ Playwright đã cách ly hoàn toàn Cookie của 2 luồng.","451","Tương tác độc lập: Đăng nhập bằng form","tests.external_demo","2026-11-29","passed","2026-11-29","TestExternalSite","test_external","",""
+**Kết quả kỳ vọng:** Báo lỗi chính xác `Epic sadface: Username and password do not match any user in this service`","1242","[TC03_WRONG_PASSWORD] Nhập sai mật khẩu của tài khoản","tests.saucedemo","2026-11-30","passed","2026-11-30","TestLoginScenarios","test_login","",""
+"","237","Kiểm tra chức năng sắp xếp với tùy chọn: hilo","tests.saucedemo","2026-11-30","passed","2026-11-30","TestInventoryScenarios","test_inventory","",""
+"","317","Kiểm tra chức năng sắp xếp với tùy chọn: lohi","tests.saucedemo","2026-11-30","passed","2026-11-30","TestInventoryScenarios","test_inventory","",""
+"**Mục tiêu:** Kiểm tra phản hồi của hệ thống đối với kịch bản: Đăng nhập với tài khoản bị khóa
+
+**Tài khoản test:** `locked_out_user` / `secret_sauce`
+
+**Kết quả kỳ vọng:** Báo lỗi chính xác `Epic sadface: Sorry, this user has been locked out.`","1251","[TC01_LOCKED_USER] Đăng nhập với tài khoản bị khóa","tests.saucedemo","2026-11-30","passed","2026-11-30","TestLoginScenarios","test_login","",""
